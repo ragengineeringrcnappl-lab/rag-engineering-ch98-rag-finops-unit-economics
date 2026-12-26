@@ -1,0 +1,16 @@
+{
+  "_notice": "SYNTHETIC demo identities. Names are invented. Login needs no password; never enable in production.",
+  "identities": [
+    {"user_id": "ten-acme-admin", "name": "Maya Lindqvist (synthetic) - tenant admin", "tenant_id": "tn-acme", "roles": ["tenant_admin", "end_user"]},
+    {"user_id": "pm-acme", "name": "Owen Park (synthetic) - product manager", "tenant_id": "tn-acme", "roles": ["product_manager", "end_user"]},
+    {"user_id": "end-acme", "name": "Priya Shah (synthetic) - end user", "tenant_id": "tn-acme", "roles": ["end_user"]},
+    {"user_id": "end-brightpath", "name": "Leo Marsh (synthetic) - end user", "tenant_id": "tn-brightpath", "roles": ["end_user"]},
+    {"user_id": "end-cobalt", "name": "Dana Okoro (synthetic) - end user", "tenant_id": "tn-cobalt", "roles": ["end_user"]},
+    {"user_id": "end-delta", "name": "Ray Kim (synthetic) - suspended tenant", "tenant_id": "tn-delta", "roles": ["end_user"]},
+    {"user_id": "fin-lee", "name": "Sun Lee (synthetic) - FinOps analyst", "tenant_id": "platform", "roles": ["finops_analyst"]},
+    {"user_id": "eng-novak", "name": "Ivan Novak (synthetic) - platform engineer", "tenant_id": "platform", "roles": ["platform_engineer"]},
+    {"user_id": "fin-ortiz", "name": "Elena Ortiz (synthetic) - finance controller", "tenant_id": "platform", "roles": ["finance_controller"]},
+    {"user_id": "sec-haddad", "name": "Karim Haddad (synthetic) - security owner", "tenant_id": "platform", "roles": ["security_owner"]},
+    {"user_id": "aud-yilmaz", "name": "Deniz Yilmaz (synthetic) - auditor", "tenant_id": "platform", "roles": ["auditor", "finops_analyst"]}
+  ]
+}

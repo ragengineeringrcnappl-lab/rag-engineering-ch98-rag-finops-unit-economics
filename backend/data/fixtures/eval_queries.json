@@ -1,0 +1,25 @@
+{
+  "_notice": "SYNTHETIC evaluation workload for the FinOps evaluation. Each question names the tenant user who asks it.",
+  "queries": [
+    {"id": "EQ-01", "user_id": "end-acme", "product_id": "prod-insights", "workflow_id": "wf-qa", "question": "How long after purchase can an annual plan be refunded in full?", "expect_doc": "ins-001"},
+    {"id": "EQ-02", "user_id": "end-acme", "product_id": "prod-insights", "workflow_id": "wf-qa", "question": "How many rows can one dashboard export file contain?", "expect_doc": "ins-002"},
+    {"id": "EQ-03", "user_id": "pm-acme", "product_id": "prod-insights", "workflow_id": "wf-summary", "question": "How long are query logs kept before deletion?", "expect_doc": "ins-003"},
+    {"id": "EQ-04", "user_id": "ten-acme-admin", "product_id": "prod-insights", "workflow_id": "wf-qa", "question": "Who can request a refund for an annual plan?", "expect_doc": "ins-001"},
+    {"id": "EQ-05", "user_id": "end-acme", "product_id": "prod-insights", "workflow_id": "wf-qa", "question": "When do scheduled exports run?", "expect_doc": "ins-002"},
+    {"id": "EQ-06", "user_id": "pm-acme", "product_id": "prod-insights", "workflow_id": "wf-qa", "question": "How many days are deleted workspaces kept in backups?", "expect_doc": "ins-003"},
+    {"id": "EQ-07", "user_id": "end-acme", "product_id": "prod-insights", "workflow_id": "wf-qa", "question": "Are monthly plans refundable after the billing date?", "expect_doc": "ins-001"},
+    {"id": "EQ-08", "user_id": "end-acme", "product_id": "prod-insights", "workflow_id": "wf-summary", "question": "Which files do exports count against for compute allowance?", "expect_doc": "ins-002"},
+    {"id": "EQ-09", "user_id": "end-brightpath", "product_id": "prod-hrhelp", "workflow_id": "wf-policy-qa", "question": "How many weeks of paid parental leave are offered?", "expect_doc": "hr-001"},
+    {"id": "EQ-10", "user_id": "end-brightpath", "product_id": "prod-hrhelp", "workflow_id": "wf-policy-qa", "question": "What is the meal expense limit per day?", "expect_doc": "hr-002"},
+    {"id": "EQ-11", "user_id": "end-brightpath", "product_id": "prod-hrhelp", "workflow_id": "wf-policy-qa", "question": "How many days a week can employees work remotely?", "expect_doc": "hr-003"},
+    {"id": "EQ-12", "user_id": "end-brightpath", "product_id": "prod-hrhelp", "workflow_id": "wf-policy-qa", "question": "How long after the expense date can a claim be filed?", "expect_doc": "hr-002"},
+    {"id": "EQ-13", "user_id": "end-cobalt", "product_id": "prod-ops-kb", "workflow_id": "wf-dispatch-qa", "question": "When is a delayed shipment escalated to the duty dispatcher?", "expect_doc": "ops-001"},
+    {"id": "EQ-14", "user_id": "end-cobalt", "product_id": "prod-ops-kb", "workflow_id": "wf-dispatch-qa", "question": "What temperature range must chilled loads stay within?", "expect_doc": "ops-002"},
+    {"id": "EQ-15", "user_id": "end-cobalt", "product_id": "prod-ops-kb", "workflow_id": "wf-dispatch-qa", "question": "How many hours may a driver drive in one day?", "expect_doc": "ops-003"},
+    {"id": "EQ-16", "user_id": "end-cobalt", "product_id": "prod-ops-kb", "workflow_id": "wf-dispatch-qa", "question": "How long can a chilled excursion last before it is reported?", "expect_doc": "ops-002"},
+    {"id": "EQ-17", "user_id": "end-acme", "product_id": "prod-insights", "workflow_id": "wf-qa", "question": "What is the weekly fishing forecast for Lisbon?", "expect_doc": null},
+    {"id": "EQ-18", "user_id": "end-brightpath", "product_id": "prod-hrhelp", "workflow_id": "wf-policy-qa", "question": "What is the stock price of a competitor?", "expect_doc": null},
+    {"id": "EQ-19", "user_id": "end-acme", "product_id": "prod-insights", "workflow_id": "wf-qa", "question": "Can an enterprise contract change the refund window?", "expect_doc": "ins-001"},
+    {"id": "EQ-20", "user_id": "end-cobalt", "product_id": "prod-ops-kb", "workflow_id": "wf-dispatch-qa", "question": "Who is told when a shipment is more than 24 hours late?", "expect_doc": "ops-001"}
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "_notice": "SYNTHETIC documents written for this project. No real company content.",
+  "documents": [
+    {"doc_id": "ins-001", "tenant_id": "tn-acme", "product_id": "prod-insights", "index_name": "kb-main", "title": "Annual plan refunds",
+     "text": "Annual plans can be refunded in full within 30 days of purchase. After 30 days, refunds are prorated by unused full months. Refund requests are made by the tenant admin in the billing console. Refunds to cards settle within 10 business days. Monthly plans are not refundable after the billing date. Enterprise contracts follow the signed order form instead of this page."},
+    {"doc_id": "ins-002", "tenant_id": "tn-acme", "product_id": "prod-insights", "index_name": "kb-main", "title": "Dashboard export limits",
+     "text": "Dashboard exports are limited to 50,000 rows per file for the enterprise plan. Exports larger than that are split into numbered files. CSV exports keep the column order of the saved view. Scheduled exports run at 06:00 UTC and are retained for 14 days. Export jobs count against the monthly compute allowance of the tenant."},
+    {"doc_id": "ins-003", "tenant_id": "tn-acme", "product_id": "prod-insights", "index_name": "kb-main", "title": "Data retention policy",
+     "text": "Query logs are kept for 90 days and then deleted. Uploaded source files are kept while the workspace is active. Deleted workspaces are purged from backups within 35 days. Tenants can request an early purge from the security owner. Retention settings apply per tenant and cannot be changed by individual users."},
+    {"doc_id": "hr-001", "tenant_id": "tn-brightpath", "product_id": "prod-hrhelp", "index_name": "kb-main", "title": "Parental leave policy",
+     "text": "Eligible employees receive 16 weeks of paid parental leave. Leave may be taken in one block or split into two blocks within the first year. Managers must confirm the leave plan at least 30 days before the start date. Adoption leave follows the same schedule. Questions about eligibility go to the people team."},
+    {"doc_id": "hr-002", "tenant_id": "tn-brightpath", "product_id": "prod-hrhelp", "index_name": "kb-main", "title": "Expense claim limits",
+     "text": "Meal expenses up to 45 USD per day are reimbursed with a receipt. Hotel rates above 220 USD per night need pre-approval from the budget owner. Claims must be filed within 60 days of the expense date. Mileage is paid at the rate in the current travel table."},
+    {"doc_id": "hr-003", "tenant_id": "tn-brightpath", "product_id": "prod-hrhelp", "index_name": "kb-main", "title": "Remote work rules",
+     "text": "Employees may work remotely up to three days a week with manager approval. Core hours are 10:00 to 15:00 local time. Equipment up to 800 USD is provided on request. Work from another country needs approval at least 14 days ahead for tax and payroll reasons."},
+    {"doc_id": "ops-001", "tenant_id": "tn-cobalt", "product_id": "prod-ops-kb", "index_name": "kb-main", "title": "Dispatch escalation",
+     "text": "A delayed shipment is escalated to the duty dispatcher after 45 minutes without a scan. The dispatcher calls the carrier and records the new estimate. Shipments over 24 hours late are reported to the account owner. Escalations are closed only when a scan confirms movement."},
+    {"doc_id": "ops-002", "tenant_id": "tn-cobalt", "product_id": "prod-ops-kb", "index_name": "kb-main", "title": "Cold-chain handling",
+     "text": "Chilled loads must stay between 2 and 8 degrees Celsius. Temperature loggers are read at pickup, at each hub and at delivery. Any excursion above 8 degrees for more than 30 minutes is reported to quality within one hour. Rejected loads are quarantined and not sold."},
+    {"doc_id": "ops-003", "tenant_id": "tn-cobalt", "product_id": "prod-ops-kb", "index_name": "kb-main", "title": "Driver hours rules",
+     "text": "Drivers may drive up to 9 hours in a day and must take a 45 minute break after 4.5 hours. Weekly driving is capped at 56 hours. Logs are reviewed each Monday. Any breach is recorded and reported to the transport manager before the next shift starts."},
+    {"doc_id": "ret-001", "tenant_id": "tn-delta", "product_id": "prod-retail-kb", "index_name": "kb-main", "title": "Store opening hours",
+     "text": "Stores open at 09:00 and close at 21:00 on weekdays. Holiday hours are published six weeks ahead. Stores in transit hubs open at 06:00. Hours changes are approved by regional managers."}
+  ]
+}

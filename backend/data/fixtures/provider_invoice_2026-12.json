@@ -1,0 +1,55 @@
+{
+  "_notice": "SYNTHETIC provider invoice. Built from the synthetic fixtures with +0.2 percent variance.",
+  "period": "2026-12",
+  "currency": "USD",
+  "lines": [
+    {
+      "line_id": "INV-2026-12-0001",
+      "resource_type": "compute",
+      "billed_amount": "0.000976",
+      "currency": "USD"
+    },
+    {
+      "line_id": "INV-2026-12-0002",
+      "resource_type": "embedding",
+      "billed_amount": "0.000000",
+      "currency": "USD"
+    },
+    {
+      "line_id": "INV-2026-12-0003",
+      "resource_type": "model_input",
+      "billed_amount": "0.221503",
+      "currency": "USD"
+    },
+    {
+      "line_id": "INV-2026-12-0004",
+      "resource_type": "model_output",
+      "billed_amount": "0.244101",
+      "currency": "USD"
+    },
+    {
+      "line_id": "INV-2026-12-0005",
+      "resource_type": "network",
+      "billed_amount": "0.000000",
+      "currency": "USD"
+    },
+    {
+      "line_id": "INV-2026-12-0006",
+      "resource_type": "rerank",
+      "billed_amount": "0.000727",
+      "currency": "USD"
+    },
+    {
+      "line_id": "INV-2026-12-0007",
+      "resource_type": "shared_platform",
+      "billed_amount": "0.030000",
+      "currency": "USD"
+    },
+    {
+      "line_id": "INV-2026-12-0008",
+      "resource_type": "vector_search",
+      "billed_amount": "0.012124",
+      "currency": "USD"
+    }
+  ]
+}

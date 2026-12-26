@@ -1,0 +1,34 @@
+{
+  "_notice": "SYNTHETIC fixture. Fictional tenants, products, budgets and prices. No real customers or personal data.",
+  "period": "2026-12",
+  "tenants": [
+    {"tenant_id": "tn-acme", "name": "Acme Analytics (synthetic)", "plan": "enterprise", "status": "active"},
+    {"tenant_id": "tn-brightpath", "name": "BrightPath HR (synthetic)", "plan": "growth", "status": "active"},
+    {"tenant_id": "tn-cobalt", "name": "Cobalt Logistics (synthetic)", "plan": "starter", "status": "active"},
+    {"tenant_id": "tn-delta", "name": "Delta Retail (synthetic, suspended)", "plan": "growth", "status": "suspended"}
+  ],
+  "products": [
+    {"product_id": "prod-insights", "tenant_id": "tn-acme", "name": "Insights Assistant",
+     "workflows": [{"workflow_id": "wf-qa", "name": "Question answering"}, {"workflow_id": "wf-summary", "name": "Report summary"}]},
+    {"product_id": "prod-hrhelp", "tenant_id": "tn-brightpath", "name": "HR Policy Helper",
+     "workflows": [{"workflow_id": "wf-policy-qa", "name": "Policy questions"}]},
+    {"product_id": "prod-ops-kb", "tenant_id": "tn-cobalt", "name": "Dispatch Knowledge",
+     "workflows": [{"workflow_id": "wf-dispatch-qa", "name": "Dispatch questions"}]},
+    {"product_id": "prod-retail-kb", "tenant_id": "tn-delta", "name": "Store Knowledge",
+     "workflows": [{"workflow_id": "wf-store-qa", "name": "Store questions"}]}
+  ],
+  "budgets": [
+    {"tenant_id": "tn-acme", "period": "2026-12", "amount": "0.50"},
+    {"tenant_id": "tn-brightpath", "period": "2026-12", "amount": "0.20"},
+    {"tenant_id": "tn-cobalt", "period": "2026-12", "amount": "0.05"},
+    {"tenant_id": "tn-delta", "period": "2026-12", "amount": "1.00"}
+  ],
+  "routes": [
+    {"primary_model": "gpt-4o", "fallback_model": "gpt-4o-mini", "embedding_model": "local-hash-1536", "index_name": "kb-main", "approved": true, "approved_by": "sec-owner-haddad"},
+    {"primary_model": "gpt-4o", "fallback_model": "gpt-4o-mini-experimental", "embedding_model": "local-hash-1536", "index_name": "kb-main", "approved": false, "approved_by": null},
+    {"primary_model": "gpt-4o", "fallback_model": "gpt-4o-mini", "embedding_model": "text-embedding-3-large", "index_name": "kb-archive", "approved": true, "approved_by": "sec-owner-haddad"}
+  ],
+  "shared_pools": [
+    {"period": "2026-12", "amount": "0.030000", "description": "Shared platform cost for the month (database instance share, gateway, logging). Synthetic."}
+  ]
+}

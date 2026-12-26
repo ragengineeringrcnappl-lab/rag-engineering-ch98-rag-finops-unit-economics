@@ -1,0 +1,13 @@
+{
+  "version": "budget-policy-2026-12-v1",
+  "soft_threshold_ratio": "0.80",
+  "actions": {"ok": "allow", "warn": "warn", "exhausted": "route_lower_cost"},
+  "exhausted_fallback": "require_approval",
+  "rate_limit_per_minute": 20,
+  "max_overrun_ratio": "0.50",
+  "tenant_overrides": {
+    "tn-brightpath": {"exhausted": "rate_limit"},
+    "tn-cobalt": {"exhausted": "require_approval"}
+  },
+  "notes": "Routing only to approved, index-compatible models. Security and grounding gates are never bypassed."
+}
