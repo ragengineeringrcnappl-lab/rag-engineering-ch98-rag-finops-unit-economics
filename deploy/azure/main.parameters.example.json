@@ -1,0 +1,33 @@
+{
+  "$schema": "https://schema.management.azure.com/schemas/2019-04-01/deploymentParameters.json#",
+  "contentVersion": "1.0.0.0",
+  "parameters": {
+    "location": {
+      "value": "<set-me>"
+    },
+    "openAiLocation": {
+      "value": "<set-me>"
+    },
+    "namePrefix": {
+      "value": "ragfinops"
+    },
+    "backendImage": {
+      "value": "<set-me>"
+    },
+    "postgresAdminPassword": {
+      "value": "<set-me-secret>"
+    },
+    "identitySecret": {
+      "value": "<set-me-secret>"
+    },
+    "serviceSecret": {
+      "value": "<set-me-secret>"
+    },
+    "ffAzureEmbeddingsEnabled": {
+      "value": false
+    },
+    "ffAzureChatEnabled": {
+      "value": false
+    }
+  }
+}
